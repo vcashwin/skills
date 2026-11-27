@@ -6,6 +6,7 @@ My collection of [Claude Code](https://claude.com/claude-code) skills.
 
 | Skill | Description |
 |---|---|
+| [`copywriting/`](./copywriting) | Copy that doesn't read like copy (posts, hooks, headlines, landing pages, ads, competitor positioning), from Harry Dry's method: the reader in a real place, something to say, three tests per sentence (visualize, falsify, nobody else can say it). Bundles scripts that mine checkable facts from a repo, collect competitor complaints with links, keep a rewrite ladder, lint drafts and render them in a phone feed, plus a swipe file and a worked example. |
 | [`create-100m-hooks/`](./create-100m-hooks) | Generate high-performing hooks and X/Twitter content for offers, including Orca-style AI coding-agent/devtool posts, using a $100M Hooks-inspired interview and variation workflow. |
 | [`generate-code/`](./generate-code) | Convert a Figma design (built with the shadcn/ui Kit for Figma) into a production-ready responsive React/TSX component, reusing the project's shadcn/ui components, Tailwind tokens, and icon library. Handles Pro Blocks, icons, and assets. |
 | [`illustration/`](./illustration) | Isometric line illustrations and diagrams in Linear / Linefold's empty-state art style (rounded cards in 30° isometric, outlined faces on a dark field, dotted text lines, colour only on what moves), drawn with a bundled JS kit and exported to SVG + PNG. `/illustration` |
