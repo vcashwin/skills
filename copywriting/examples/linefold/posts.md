@@ -131,7 +131,7 @@ Tests: "blast radius" has to be translated, and the rule was not something we co
 >
 > "everything else is a revert away."
 >
-> what isn't: database migrations, and anything a customer sees first.
+> what isn't: database migrations, and anything that goes out to customers.
 
 Lint: clean. Moves: someone else's sentence was better than ours, so use theirs (taste, not invention);
 zoom in from "blast radius" to "database migrations".
